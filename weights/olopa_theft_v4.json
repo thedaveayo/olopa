@@ -1,0 +1,139 @@
+{
+  "name": "Olopa-v4",
+  "description": "Fixed blend of two 79,921-parameter pose networks: 0.75 x v2-recipe network + 0.25 x network trained with UCF-Crime thefts (no UCF hard-normals). Exported as one ONNX graph.",
+  "input": {
+    "name": "windows",
+    "shape": [
+      "n",
+      16,
+      61
+    ],
+    "about": "2-second windows of one tracked person, 16 steps, 61 features from olopa/features.py window_features()"
+  },
+  "output": {
+    "name": "theft_prob",
+    "shape": [
+      "n"
+    ]
+  },
+  "trained_on": "All training data in the paper (PoseLift, RetailS, UCF-Crime train, and clips that are not redistributed), seed 0. It has seen the PoseLift test videos, so do not evaluate it on PoseLift; see results/ for held-out scores.",
+  "thresholds_per_camera_hour": {
+    "50": 0.4233923718857406,
+    "20": 0.7540322549858285,
+    "10": 0.8630037985375169
+  },
+  "thresholds_note": "Calibrated on RetailS validation footage to give about 50/20/10 false alerts per camera-hour there. Other cameras will differ.",
+  "default_threshold": 0.7540322549858285,
+  "onnx_parity_max_diff": 2.98e-07,
+  "track_c_ucf_test_this_file": {
+    "n_shoplift_events": 25,
+    "normal_hours": 0.373,
+    "window_roc_auc": 0.5617,
+    "window_pr_auc": 0.1247,
+    "catch_at_50": 1.0,
+    "catch_at_20": 0.72,
+    "catch_at_10": 0.44,
+    "ucf_norm_fa_at_50": 243.65,
+    "ucf_norm_fa_at_20": 104.42,
+    "ucf_norm_fa_at_10": 50.87
+  },
+  "out_of_fold_3seed_mean_std": {
+    "auc_pl": [
+      0.7186,
+      0.0014
+    ],
+    "ap_pl": [
+      0.772,
+      0.0094
+    ],
+    "pl20": [
+      0.4806,
+      0.0719
+    ],
+    "pl10": [
+      0.2791,
+      0.019
+    ],
+    "fa20": [
+      15.9579,
+      0.1411
+    ],
+    "fa10": [
+      7.958,
+      0.09
+    ],
+    "auc_stg": [
+      0.711,
+      0.0063
+    ],
+    "stg20": [
+      0.6297,
+      0.0087
+    ],
+    "af_cv": [
+      0.6242,
+      0.0053
+    ],
+    "af_fa": [
+      2.1105,
+      0.0445
+    ],
+    "b1_auc": [
+      0.6572,
+      0.0198
+    ],
+    "b1_cat": [
+      0.8148,
+      0.1047
+    ],
+    "b1_fa": [
+      1.953,
+      0.0445
+    ],
+    "b2_auc": [
+      0.6022,
+      0.0055
+    ],
+    "b2_cat": [
+      0.479,
+      0.0108
+    ],
+    "b3_auc": [
+      0.6973,
+      0.0044
+    ],
+    "b3_cat": [
+      0.2171,
+      0.011
+    ],
+    "s1_auc": [
+      0.713,
+      0.0039
+    ],
+    "tc_window_roc_auc": [
+      0.5612,
+      0.0066
+    ],
+    "tc_window_pr_auc": [
+      0.121,
+      0.0033
+    ],
+    "tc_catch_at_20": [
+      0.72,
+      0.0
+    ],
+    "tc_ucf_norm_fa_at_20": [
+      103.5333,
+      6.3121
+    ],
+    "tc_catch_at_10": [
+      0.4267,
+      0.0499
+    ],
+    "tc_ucf_norm_fa_at_10": [
+      52.6567,
+      2.5267
+    ]
+  },
+  "licence": "CC BY-NC 4.0, see MODEL_LICENSE.md"
+}

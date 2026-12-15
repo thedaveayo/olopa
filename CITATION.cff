@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, protocol or model, please cite the paper."
+title: "Olopa: Pose-Based Shoplifting Detection for Low-Cost CCTV, with a Leakage-Controlled Evaluation Protocol"
+authors:
+  - family-names: Olujobi
+    given-names: David
+    affiliation: Olopa
+type: software
+repository-code: "https://github.com/thedaveayo/olopa"
+license: MIT
+date-released: 2026-12-15
+preferred-citation:
+  type: article
+  title: "Olopa: Pose-Based Shoplifting Detection for Low-Cost CCTV, with a Leakage-Controlled Evaluation Protocol"
+  authors:
+    - family-names: Olujobi
+      given-names: David
+      affiliation: Olopa
+  year: 2026
+  notes: "arXiv preprint; add the arXiv identifier once assigned."
