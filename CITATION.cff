@@ -17,4 +17,8 @@ preferred-citation:
       given-names: David
       affiliation: Olopa
   year: 2026
-  notes: "arXiv preprint; add the arXiv identifier once assigned."
+  publisher:
+    name: Zenodo
+  doi: "10.5281/zenodo.25272529"
+  url: "https://doi.org/10.5281/zenodo.25272529"
+  notes: "Preprint."

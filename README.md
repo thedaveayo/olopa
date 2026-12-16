@@ -2,7 +2,9 @@
 
 Code, evaluation protocol, data splits, held-out scores and model weights for the paper
 
-> David Olujobi. *Olopa: Pose-Based Shoplifting Detection for Low-Cost CCTV, with a Leakage-Controlled Evaluation Protocol.* 2026.
+> David Olujobi. *Olopa: Pose-Based Shoplifting Detection for Low-Cost CCTV, with a Leakage-Controlled Evaluation Protocol.* Preprint, Zenodo, 2026. [doi:10.5281/zenodo.25272529](https://doi.org/10.5281/zenodo.25272529)
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25272529.svg)](https://doi.org/10.5281/zenodo.25272529)
 
 Olopa is a 79,921-parameter network that scores two-second windows of one tracked person's body-pose keypoints for shoplifting. The released model, **Olopa-v4**, is a fixed 75/25 blend of two such networks, exported as one ONNX file that runs offline on an ordinary CPU. It works from skeletons only, so no faces or clothing are used.
 
@@ -100,4 +102,16 @@ Thresholds for about 50, 20 and 10 false alerts per camera-hour are in `weights/
 
 ## Citation
 
-See `CITATION.cff`.
+```bibtex
+@misc{olujobi2026olopa,
+  author    = {Olujobi, David},
+  title     = {Olopa: Pose-Based Shoplifting Detection for Low-Cost {CCTV}, with a Leakage-Controlled Evaluation Protocol},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25272529},
+  url       = {https://doi.org/10.5281/zenodo.25272529},
+  note      = {Preprint}
+}
+```
+
+The same entry is in `CITATION.cff`.
