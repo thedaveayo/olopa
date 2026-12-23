@@ -8,6 +8,8 @@ Code, evaluation protocol, data splits, held-out scores and model weights for th
 
 Olopa is a 79,921-parameter network that scores two-second windows of one tracked person's body-pose keypoints for shoplifting. The released model, **Olopa-v4**, is a fixed 75/25 blend of two such networks, exported as one ONNX file that runs offline on an ordinary CPU. It works from skeletons only, so no faces or clothing are used.
 
+**Model on Hugging Face:** [thedaveayo/olopa-v4](https://huggingface.co/thedaveayo/olopa-v4)
+
 ## Results at a glance
 
 Three-seed means. Full tables and protocol are in the paper.
